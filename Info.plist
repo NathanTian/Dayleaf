@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>CFBundleIdentifier</key><string>org.dayleaf.mac</string>
+<key>CFBundleExecutable</key><string>Dayleaf</string>
+<key>CFBundleName</key><string>Dayleaf</string>
+<key>CFBundleDisplayName</key><string>叶历 Dayleaf</string>
+<key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Dayleaf.icns</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSCalendarsFullAccessUsageDescription</key><string>允许叶历查看、新建和编辑系统日程。数据仅由系统日历账户同步。</string>
+<key>NSRemindersFullAccessUsageDescription</key><string>允许叶历展示并管理带截止日期的系统提醒事项。</string>
+<key>CFBundleURLTypes</key>
+<array><dict><key>CFBundleURLName</key><string>org.dayleaf.mac.date</string><key>CFBundleURLSchemes</key><array><string>dayleaf</string></array></dict></array>
+</dict>
+</plist>
